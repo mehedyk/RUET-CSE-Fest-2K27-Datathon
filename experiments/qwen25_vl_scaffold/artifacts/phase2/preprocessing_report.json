@@ -1,0 +1,33 @@
+{
+    "project": "RUET CSE Fest 2K27 - Onneshon Datathon",
+    "training": {
+        "original_samples": 2976,
+        "cleaned_samples": 2976,
+        "missing_value_samples": 0,
+        "invalid_answer_labels": 0,
+        "invalid_options": 0,
+        "invalid_images": 0
+    },
+    "testing": {
+        "original_samples": 3947,
+        "cleaned_samples": 3947,
+        "missing_value_samples": 0,
+        "invalid_options": 0,
+        "invalid_images": 0
+    },
+    "duplicate_analysis": {
+        "repeated_question_types": 98,
+        "duplicate_image_records": 0,
+        "cross_split_exact_image_matches": 0
+    },
+    "preprocessing": [
+        "Unicode NFC normalization",
+        "Whitespace normalization",
+        "BOM removal",
+        "Zero-width space removal",
+        "Answer label normalization",
+        "Image integrity validation",
+        "Exact image duplicate detection"
+    ],
+    "record_deletion": false
+}

@@ -1,0 +1,64 @@
+{
+    "project": "RUET CSE Fest 2K27 - Onneshon Datathon",
+    "phase": "Phase 3 - Train-Validation Split",
+    "random_seed": 42,
+    "target_val_ratio": 0.2,
+    "split_strategy": "StratifiedShuffleSplit (train_test_split test_size=0.20, stratify=answer)",
+    "counts": {
+        "total_cleaned_train": 2976,
+        "train_split": 2380,
+        "validation_split": 596,
+        "train_ratio": 0.799731,
+        "validation_ratio": 0.200269
+    },
+    "leakage_checks": {
+        "duplicate_ids": 0,
+        "duplicate_complete_records": 0,
+        "duplicate_image_paths": 0,
+        "duplicate_image_sha256_records": 0,
+        "duplicate_image_sha256_groups": 0,
+        "repeated_question_types": 98
+    },
+    "label_distribution": {
+        "A": {
+            "full_count": 642,
+            "full_pct": 21.57,
+            "train_count": 513,
+            "train_pct": 21.55,
+            "val_count": 129,
+            "val_pct": 21.64
+        },
+        "B": {
+            "full_count": 618,
+            "full_pct": 20.77,
+            "train_count": 494,
+            "train_pct": 20.76,
+            "val_count": 124,
+            "val_pct": 20.81
+        },
+        "C": {
+            "full_count": 600,
+            "full_pct": 20.16,
+            "train_count": 480,
+            "train_pct": 20.17,
+            "val_count": 120,
+            "val_pct": 20.13
+        },
+        "D": {
+            "full_count": 604,
+            "full_pct": 20.3,
+            "train_count": 483,
+            "train_pct": 20.29,
+            "val_count": 121,
+            "val_pct": 20.3
+        },
+        "E": {
+            "full_count": 512,
+            "full_pct": 17.2,
+            "train_count": 410,
+            "train_pct": 17.23,
+            "val_count": 102,
+            "val_pct": 17.11
+        }
+    }
+}

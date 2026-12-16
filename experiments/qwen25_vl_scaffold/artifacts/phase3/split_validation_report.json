@@ -1,0 +1,13 @@
+{
+    "train_file_exists": true,
+    "val_file_exists": true,
+    "reloaded_train_rows": 2380,
+    "reloaded_val_rows": 596,
+    "columns_match": true,
+    "options_are_5_item_lists": true,
+    "zero_id_overlap": true,
+    "zero_image_overlap": true,
+    "zero_sha256_overlap": true,
+    "exact_row_conservation": true,
+    "all_checks_passed": true
+}

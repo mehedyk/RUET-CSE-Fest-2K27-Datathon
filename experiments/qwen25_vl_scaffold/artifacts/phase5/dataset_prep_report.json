@@ -1,0 +1,18 @@
+{
+    "project": "RUET CSE Fest 2K27 - Onneshon Datathon",
+    "phase": "Phase 5 - Model-Specific Dataset Preparation",
+    "selected_model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "max_image_side": 448,
+    "counts": {
+        "prepared_train": 2380,
+        "prepared_val": 596,
+        "prepared_test": 3947
+    },
+    "prompt_char_length": {
+        "train_mean": 230.23,
+        "train_max": 596,
+        "val_mean": 226.94,
+        "val_max": 494
+    },
+    "validation_passed": true
+}

@@ -1,0 +1,62 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+*.ipynb_tmp
+
+# Competition raw data & submissions (Rule 2: do not redistribute organizer data)
+data/
+src/data/
+*.jsonl
+images/
+submission.csv
+submission*.csv
+sample_submission.csv
+
+# Model weights, adapters, wheels, and binary caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.whl
+*.traineddata
+adapter_best/
+adapter_ep*/
+qwen3_*/
+qwen3_5_*/
+stage/
+onneshon/
+outputs/
+tmp/
+
+# Numerical caches & large artifacts
+*.npy
+*.npz
+*.zip
+*.tar.gz
+
+# Secrets & credentials
+.env
+.env.*
+kaggle.json
+*.key
+*.pem
+
+# Editor & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+singulate-pro-windows.exe
